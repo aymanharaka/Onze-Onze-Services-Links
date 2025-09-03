@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mes Liens • WhatsApp • Facebook • Viber • Instagram</title>
+  <meta name="description" content="Accédez rapidement à mes liens : WhatsApp, Facebook, Viber, Instagram.">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --primary: #10b981;
+      --fb: #1877f2;
+      --wa: #25D366;
+      --viber: #7360F2;
+      --ig: #E1306C;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background: radial-gradient(1200px 800px at 50% -10%, #1f2937 0%, var(--bg) 60%);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 520px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+      backdrop-filter: blur(6px);
+    }
+    .title { font-size: 24px; font-weight: 800; margin: 0 0 6px; }
+    .subtitle { margin: 0 0 20px; font-size: 14px; color: var(--muted); }
+    .links { display: grid; gap: 14px; }
+    .btn {
+      display: flex; align-items: center; gap: 12px;
+      text-decoration: none; color: white; font-weight: 700;
+      padding: 14px 16px; border-radius: 16px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(255,255,255,0.04);
+      transition: transform .08s ease, background .2s ease;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+    .btn:hover { transform: translateY(-1px); background: rgba(255,255,255,0.07); }
+    .badge { font-size: 12px; font-weight: 700; margin-left: auto; padding: 6px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,.18); }
+    .wa .badge { background: rgba(37,211,102,.12); }
+    .fb .badge { background: rgba(24,119,242,.12); }
+    .viber .badge { background: rgba(115,96,242,.12); }
+    .ig .badge { background: rgba(225,48,108,.12); }
+    .icon { width: 24px; height: 24px; }
+    footer { margin-top: 18px; font-size: 12px; color: var(--muted); text-align: center; }
+    .number { opacity: .85; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1 class="title">Mes Liens</h1>
+    <p class="subtitle">Cliquez pour me contacter rapidement :</p>
+    <div class="links">
+      <!-- WhatsApp -->
+      <a class="btn wa" href="https://wa.me/213554272260" target="_blank" rel="noopener">
+        <span>📱 WhatsApp</span>
+        <span class="badge">+213554272260</span>
+      </a>
+
+      <!-- Facebook -->
+      <a class="btn fb" href="https://www.facebook.com/share/1CjiAmBRi8/" target="_blank" rel="noopener">
+        <span>📘 Facebook</span>
+        <span class="badge">Page Officielle</span>
+      </a>
+
+      <!-- Viber -->
+      <a class="btn viber" href="viber://chat?number=%2B2130675716801">
+        <span>📞 Viber</span>
+        <span class="badge">Chat direct</span>
+      </a>
+
+      <!-- Instagram -->
+      <a class="btn ig" href="https://www.instagram.com/onze_onze_services?igsh=eDF2ajNrY2VqNnJ4" target="_blank" rel="noopener">
+        <span>📷 Instagram</span>
+        <span class="badge">@onze_onze_services</span>
+      </a>
+    </div>
+    <footer>Made with ❤️ — Onze Onze Services</footer>
+  </main>
+</body>
+</html>
